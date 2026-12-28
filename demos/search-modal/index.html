@@ -1,0 +1,55 @@
+<!-- <!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索弹窗</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button class="search-trigger" id="trigger">🔍 搜索</button>
+ 模态层：默认隐藏 
+    <div class="modal-mask" id="mask">
+        <div class="modal-panel" id="panel">
+        <input class="modal-input" id="input" placeholder="搜索">
+        <div class="modal-list" id="list">
+            <div class="item">1. 两数之和</div>
+            <div class="item">2. 两数相加</div>
+        </div>
+        </div>
+    </div>
+     <div class="search-wrap">
+        <input class="search-input" placeholder="input problem number">
+        <div class="search-panel" id="panel">
+        </div>
+    </div> 
+    <script type="module" src="./main.ts"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索弹窗</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <button class="search-trigger" id="trigger">🔍 搜索</button>
+
+  <div class="modal-mask" id="mask">
+    <div class="modal-panel">
+      <input class="modal-input" id="input" placeholder="搜索题目">
+      <!-- tab 栏 -->
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-type="problem">题目</button>
+        <button class="tab" data-type="user">用户</button>
+        <button class="tab" data-type="list">题单</button>
+      </div>
+      <div class="modal-list" id="list"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

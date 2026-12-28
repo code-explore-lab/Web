@@ -1,0 +1,132 @@
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #1877f2;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 24px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+body {
+    background-color: #fff;
+}
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.lang {
+  color: #666;
+  font-size: 16px;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #1877f2;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.field {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1877f2;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-outline {
+  padding: 13px;
+  border: 1px solid #1877f2;
+  border-radius: 8px;
+  background: #fff;
+  color: #1877f2;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.forgot {
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.meta {
+  margin-top: 10px;
+  color: #444;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.error-text {
+  color: #d93025;
+  font-size: 14px;
+  min-height: 20px;
+  text-align: center;
+}
+
+.error-text.success {
+  color: #188038;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.input-wrap {
+  position: relative;
+  width: 100%;
+}
+.eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}

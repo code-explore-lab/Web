@@ -1,0 +1,124 @@
+.search-wrap {
+  position: relative; /* 重点：面板以它做定位父级 */
+  width: 500px;
+  margin: 30px auto;
+  font-family: system-ui, sans-serif;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  box-sizing: border-box;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #f9fafb;
+  outline: none;
+}
+.search-input:focus {
+  border-color: #d1d5db;
+  background: #fff;
+}
+.search-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  overflow: hidden;
+  display: none;
+  padding: 4px 0;
+}
+
+.search-panel .item {
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.search-panel .item:hover {
+  background: #f3f4f6;
+}
+/* 遮罩：全屏，默认隐藏 */
+.modal-mask {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  z-index: 999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.modal-panel {
+  width: 640px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 12px 45px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+.modal-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  padding: 14px 16px;
+  font-size: 16px;
+  outline: none;
+}
+
+.modal-list {
+  max-height: 320px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;   /* 子元素从上到下排 */
+}
+
+
+.modal-list .item {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.modal-list .item:hover {
+  background: #f3f4f6;
+}
+
+.search-trigger {
+  font-size: 16px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.item {
+  display: block;
+  padding: 10px 16px ;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+.item:hover {
+  background-color: #f3f4f6
+}
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #eee;
+}
+.tab {
+  border: none;
+  background: #f3f4f6;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.tab.active {
+  background: #e5e7eb;
+  font-weight: bold;
+}
+.tab:hover {
+  background: #e9e9eb;
+}

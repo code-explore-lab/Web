@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="login-page">
+    <p class="lang">中文(简体)</p>
+
+    <div class="logo">f</div>
+
+    <form class="login-form" id="loginForm">
+      <input type="text" class="field" id="account" placeholder="手机号或邮箱">
+      <div class="input-wrap">
+        <input id="password" type="password" class="field" placeholder="密码">
+        <button id = "togglePwdBtn" type = "button" class = "eye-btn">👁</button>
+      </div>
+      <button type="submit" class="btn-primary" id="loginBtn">登录</button>
+      <p class="error-text" id="errorText" role="alert"></p>
+    </form>
+    <form class="login-form" id="secondaryForm">
+        <input type="text" class="field" placeholder="iphone number">
+        <a class="btn-primary" href="https://github.com/syloe1">go syloe1</a>
+    </form>
+
+    <a class="forgot" href="#">忘记密码？</a>
+    <button type="button" class="btn-outline">创建新账户</button>
+
+    <p class="meta">Meta</p>
+  </div>
+
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>
